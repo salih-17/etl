@@ -1,0 +1,1 @@
+import{Zp as e}from"./icons-CS8xwjuY.js";var t={name:`clock-2`,size:24,node:[[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}],[`path`,{d:`M12 6v6l4-2`,key:`1r2kuh`}]]};t.node;var n=e(t);export{t as __iconData,n as default};

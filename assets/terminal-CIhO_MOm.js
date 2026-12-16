@@ -1,0 +1,1 @@
+import{Zp as e}from"./icons-CS8xwjuY.js";var t={name:`terminal`,size:24,node:[[`path`,{d:`M12 19h8`,key:`baeox8`}],[`path`,{d:`m4 17 6-6-6-6`,key:`1yngyt`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
